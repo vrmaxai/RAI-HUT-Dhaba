@@ -52,12 +52,12 @@ const CLIENT_CONFIG = {
   logoInitials: "RH",
   // TODO: yahan client ka asli Google write-review link / Place ID replace kar sakte hain
   googleReviewUrl:
-    "https://search.google.com/local/writereview?placeid=REPLACE_WITH_CLIENT_PLACE_ID",
+    "https://search.google.com/local/writereview?placeid=ChIJe00VRE-9GzkRaHq2RvPJqUM",
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=RAI+HUT+Dhaba+Gurdaspur+Shri+Hargobindpur+Tanda+Rd+Kootan+Kunt+Punjab+143527",
   // 8 Quick Actions (4 upar: Call, WhatsApp, Save Contact, Directions | niche active social links)
-  instagramUrl: "",
-  facebookUrl: "",
+  instagramUrl: "https://www.instagram.com/raihutanddhaba?hvrq=dHk4c2pxODhjcDZ4",
+  facebookUrl: "https://www.facebook.com/share/1EFZrSCuPP/",
   websiteUrl: "",
   googlePageUrl:
     "https://www.google.com/maps/search/?api=1&query=RAI+HUT+Dhaba+Kootan+Kunt+Gurdaspur+Punjab+143527",
