@@ -19,110 +19,101 @@ const RECENT_WINDOW = 25;               // Lagatar 25-50 reviews me pattern repe
    Verified Address: Gurdaspur - Shri Hargobindpur - Tanda Rd,
                      Kootan, Kunt, Punjab 143527
    Verified Phone: +91 96980 00063 | Rating: 4.5★ (298 Reviews)
-   Price Range: ₹200–400 per person | Open · Closes 11 PM
-   Features: Family Hall, All You Can Eat, Outdoor Seating, Dine-in & Takeaway
-   100% COMPLETE MENU COVERAGE (ALL 8 UPLOADED MENU PAGES):
+   Price Range: ₹200–400 per person | Timings: Open · Closes 11 PM
+   Features: Family Hall · Outdoor Seating · All you can eat · Dine-in & Takeaway
+   100% Complete 8-Page Menu Coverage:
    1. Soya Chaap:
-      Malai Chaap, Tandoori Chaap, Achari Chaap, Pudina Chaap, Masala Chaap
-   2. Tandoor Ke Angaro Se Non-Veg & Fish:
-      Tandoori Chicken, Irani Chicken, Malai Chicken, Irani/Achari/Malai/Pudina/
-      Onion/Haryali/Gulabi/Garlic Chicken Tikka, Chicken Tikka, Chicken Seekh Kabab,
-      Reshmi Kabab, Chicken Kastoori Kabab, Afgani Chicken Stuffed,
-      Fish Pakora, Fish Tikka, Fish Irani/Achari/Malai Tikka, Fish Fry,
-      Fish Fingers (8 Pcs), Fish Chilly, Fish Garlic, Fish + Chips (8 Pcs), Fish Afgani
-   3. Indian Non-Veg & Mutton:
-      Butter Chicken, Karahi Chicken, Chicken Do Piaza, Chicken Curry,
-      Rara Chicken, Cream Chicken, Lemon Chicken, Palak Chicken (Bone & Boneless),
-      Chicken Kali Mirch Masala, Chicken Taka Tak, Chicken Malai Korma,
-      Hyderabadi Chicken Boneless, Chicken Tikka Butter Masala, Keema Chicken Curry,
-      Chicken Masala (Spl. Desi Ghee), Chicken Patiala Special,
-      Special Karahi Chicken (Spl. Desi Ghee), Fish Curry, Fish Tomato,
-      Fish Tikka Butter Masala, Mutton Curry, Mutton Rogan Josh, Palak Mutton,
-      Mutton Do Piaza, Mutton Achari, Mutton Masala, Keema Mutton Curry,
-      Egg Bhurji, Masala Omelet
-   4. Tandoor Ke Angaro Se Veg:
-      Paneer Tikka, Paneer Achari/Irani/Malai/Pudina Tikka, Paneer Tikka Tiranga,
-      Mushroom Tikka, Mushroom Achari/Pudina/Stuffed/Irani Tikka, Veg Seekh Kabab
-   5. Indian Veg & Dal:
-      Dal Fry, Dal Handi, Dal Makhani, Yellow Dal Tadka, Paneer Bhurji, Paneer Tomato,
-      Paneer Pasanda, Mutter Paneer, Palak Paneer, Shahi Paneer, Karahi Paneer,
-      Paneer Taka Tak, Paneer Butter Masala, Paneer Tikka Lababdar, Paneer Dilruba,
-      Paneer Malai Methi, Mushroom Mutter, Mushroom Do Piaza, Mushroom Butter Masala,
-      Karahi Mushroom, Malai Kofta, Palak Kofta, Palak Corn, Palak Chana,
-      Mix Veg, Karahi Veg, Veg Butter Masala, Channa Masala, Channa Paneer
-   6. Chinese Veg & Chinese Non-Veg:
-      Veg Manchurian, Veg Spring Rolls (10 Pcs), Cheese Corn Roll, Veg Crispy,
-      Veg & Cheese Cocktail Kabab, Veg & Cheese Veg Chopsuey, Cheese Finger,
-      Golden Fried Baby Corn, Cheese Manchurian, Garlic Cheese, Cheese Chilly,
-      Mushroom Chilly, Mushroom Duplex, Chicken Corn Roll, American Chopsuey,
-      Chicken Lolly Pop, Chicken Manchurian, Chicken Fry, Chilly Chicken (Bone/Boneless),
-      Chicken Pakora Boneless, Golden Fry Chicken, Lemon Chicken,
-      Garlic Chicken Boneless, Chicken Singapori Boneless
-   7. Veg/Non-Veg Noodles & Soups:
-      Veg Noodles, Veg Hakka/Chilly Garlic/Cheese/Mushroom Noodles, Rai Hut Special Noodles,
-      Egg Noodles, Chicken Noodles, Chicken Singapori/Hakka/Garlic Noodles,
-      Rai Hut Special Chicken Noodles, Tomato Soup, Veg Sweet Corn/Hot & Sour/Manchow/
-      Cream Soup, Chicken Sweet Corn/Manchow/Hot & Sour/Plain/Cream Soup, Rai Hut Special Soup
-   8. Veg & Non-Veg Pizzas (Regular & Family):
-      Onion Tomato, Onion Capsicum, Cheese Tomato, Mix Veg, Cheese Tomato Capsicum,
-      Chilly Paneer, Plain Cheese, Special Paneer, Cheese Corn, Onion Mushroom Capsicum,
-      Veggie Delight, Five Topping, Special Mushroom, Rai Hut Special Pizza,
-      Chicken Capsicum Cheese, Chicken Corn Cheese, Onion Chicken, Chilly Chicken,
-      Chicken Pizza, Chicken Salami Cheese, Chicken Sausage Cheese, Chicken Delight,
-      Chicken Sausage Corn Pizza
-   9. Quick Bites, Pasta & Grilled Sandwiches:
-      French Fries, Masala Fries, Red Pasta, White Pasta (Veg/Non-Veg),
-      Veg/Plain Cheese/Cheese/Mushroom/Chilly Paneer/Veg Jambo/Rai Hut Special Grilled S/W,
-      Egg/Chicken/Sausage/Salami/Chicken Jambo/Rai Hut Special Non-Veg Grilled S/W
-   10. Saath Main (Breads, Raita, Salad & Sides):
-       Plain/Butter Roti, Makki Ki Roti, Missi Roti, Plain/Butter/Garlic/Garlic Pudina Naan,
-       Lachha Parantha, Paneer Parantha, Onion/Onion Garlic Kulcha, Mix Parantha with Curd,
-       Cheese Naan with Gravy, Keema Naan with Gravy (Non-Veg),
-       Mix/Boondi/Pineapple/Mix Fruit Raita, Green/Kachumber/Cream/Russian/Punjabi Salad,
-       Sirka Onion, Masala/Dry/Fry Papad, Peanuts Masala
-   11. Basmati Ka Khazana (Rice & Biryani):
-       Plain Rice, Zeera Rice, Veg/Cheese/Mushroom/Chicken Fried Rice,
-       Veg Biryani (with Gravy), Chicken Biryani (with Gravy), Mutton Biryani (with Gravy)
-   12. Cold Drinks, Shakes & Ice Cream:
-       Cold Drinks, Khara Soda, Fresh Lemon Soda, Red Bull, Hot Coffee, Tea,
-       Vanilla/Strawberry/Chocolate/Mango Shake, Cold Coffee,
-       Ice Cream (Vanilla, Strawberry, Butter Scotch, Chocolate, Kulfi, Kaju Kishmish,
-       Mix Fruit) & Garam Gulab Jamun (2 Pcs)
+      - Malai Chaap, Tandoori Chaap, Achari Chaap, Pudina Chaap, Masala Chaap
+   2. Tandoor Ke Angaro Se Non-Veg:
+      - Tandoori Chicken, Irani Chicken, Malai Chicken, Irani/Achari/Malai/
+        Pudina/Onion/Haryali/Gulabi/Garlic Chicken Tikka, Chicken Tikka,
+        Chicken Seekh Kabab, Reshmi Kabab, Chicken Kastoori Kabab,
+        Afgani Chicken Stuffed
+   3. Fish Specials:
+      - Fish Pakora, Fish Tikka, Fish Irani/Achari/Malai Tikka, Fish Fry,
+        Fish Fingers (8 Pcs), Fish Chilly, Fish Garlic, Fish + Chips (8 Pcs),
+        Fish Afgani, Fish Curry, Fish Tomato, Fish Tikka Butter Masala
+   4. Indian Non-Veg & Mutton:
+      - Butter Chicken, Karahi Chicken, Chicken Do Piaza, Chicken Curry,
+        Rara Chicken, Cream/Lemon/Palak Chicken (Bone & Boneless),
+        Chicken Kali Mirch Masala, Chicken Taka Tak, Chicken Malai Korma,
+        Hyderabadi Chicken Boneless, Chicken Tikka Butter Masala,
+        Keema Chicken Curry, Chicken Masala (Spl. Desi Ghee),
+        Chicken Patiala Special, Special Karahi Chicken (Spl. Desi Ghee),
+        Mutton Curry, Mutton Rogan Josh, Palak Mutton, Mutton Do Piaza,
+        Mutton Achari, Mutton Masala, Keema Mutton Curry, Egg Bhurji, Masala Omelet
+   5. Tandoor Ke Angaro Se Veg & Indian Veg:
+      - Paneer Tikka, Paneer Achari/Irani/Malai/Pudina Tikka, Paneer Tikka Tiranga,
+        Mushroom Tikka, Mushroom Achari/Pudina/Stuffed/Irani Tikka, Veg Seekh Kabab
+      - Dal Fry, Dal Handi, Dal Makhani, Yellow Dal Tadka, Paneer Bhurji/Tomato/
+        Pasanda/Mutter/Palak/Shahi/Karahi/Taka Tak/Butter Masala/Tikka Lababdar/
+        Dilruba/Malai Methi, Mushroom Mutter/Do Piaza/Butter Masala/Karahi,
+        Malai Kofta, Palak Kofta/Corn/Chana, Mix Veg, Karahi Veg,
+        Veg Butter Masala, Channa Masala, Channa Paneer
+   6. Chinese Veg & Non-Veg, Noodles & Soups:
+      - Veg/Cheese Manchurian, Veg Spring Rolls (10 Pcs), Cheese Corn Roll,
+        Veg Crispy, Veg/Cheese Cocktail Kabab, Veg/Cheese Chopsuey,
+        Cheese Finger, Golden Fried Baby Corn, Garlic Cheese, Cheese/Mushroom Chilly,
+        Mushroom Duplex, Chicken Corn Roll, American Chopsuey, Chicken Lolly Pop,
+        Chicken Manchurian, Chicken Fry, Chilly Chicken (Bone/Boneless),
+        Chicken Pakora Boneless, Golden Fry/Lemon/Garlic/Singapori Chicken
+      - Veg/Hakka/Chilly Garlic/Cheese/Mushroom/Rai Hut Special Noodles,
+        Egg/Chicken/Singapori/Hakka/Garlic Chicken/Rai Hut Special Chicken Noodles
+      - Tomato, Sweet Corn, Hot & Sour, Manchow, Plain, Cream, Rai Hut Special Soup
+   7. Veg & Non-Veg Pizzas, Grilled Sandwiches, Pasta & Quick Bites:
+      - Regular & Family Veg/Non-Veg Pizzas (Onion Tomato, Onion Capsicum,
+        Cheese Tomato, Mix Veg, Chilly Paneer, Plain Cheese, Special Paneer,
+        Cheese Corn, Onion Mushroom Capsicum, Veggie Delight, Five Topping,
+        Special Mushroom, Chicken Capsicum/Corn Cheese, Onion/Chilly Chicken,
+        Chicken Salami/Sausage Cheese, Chicken Delight, Rai Hut Special Pizza)
+      - French Fries, Masala Fries, Red Pasta, White Pasta (Veg/Non-Veg)
+      - Veg/Plain Cheese/Cheese/Mushroom/Chilly Paneer/Veg Jambo/Rai Hut Special
+        Grilled Sandwiches & Egg/Chicken/Sausage/Salami/Chicken Jambo/Rai Hut Special
+   8. Basmati Ka Khazana, Saath Main Breads/Sides, Shakes, Drinks & Ice Cream:
+      - Plain/Zeera Rice, Veg/Cheese/Mushroom/Chicken Fried Rice,
+        Veg/Chicken/Mutton Biryani (with Gravy)
+      - Plain/Butter/Makki Ki/Missi Roti, Plain/Butter/Garlic/Garlic Pudina Naan,
+        Lachha/Paneer/Mix Parantha with Curd, Onion/Onion Garlic Kulcha,
+        Cheese Naan with Gravy, Keema Naan with Gravy, Mix/Boondi/Pineapple/
+        Mix Fruit Raita, Green/Kachumber/Cream/Russian/Punjabi Salad,
+        Sirka Onion, Masala/Dry/Fry Papad, Peanuts Masala
+      - Cold Drinks, Khara Soda, Fresh Lemon Soda, Red Bull, Hot Coffee, Tea,
+        Vanilla/Strawberry/Chocolate/Mango Shake, Cold Coffee
+      - Vanilla, Strawberry, Butter Scotch, Chocolate, Kulfi, Kaju Kishmish,
+        Mix Fruit Ice Cream & Garam Gulab Jamun (2 Pcs)
    ===================================================================== */
 const OWNER_NAME = process.env.OWNER_NAME || 'RAI HUT Dhaba team';
 const SHOP_WORD = 'Punjabi dhaba and family restaurant';
-const PRODUCT_WORD = 'Soya Chaap, Tandoori Chicken, Fish Tikka & Fry, Butter Chicken, Mutton Rogan Josh, Paneer Tikka, Dal Makhani, Chinese starters, Noodles, Soups, Pizzas, Grilled Sandwiches, Pasta, Biryani, Keema/Cheese Naan, Kulcha, Shakes or Garam Gulab Jamun';
+const PRODUCT_WORD = 'Butter Chicken, Desi Ghee Karahi Chicken, Tandoori Chicken, Fish Fry, Mutton Rogan Josh, Soya Chaap, Paneer Tikka, Dal Makhani, Chinese starters, Noodles, Pizzas, Grilled Sandwiches, Biryani, Keema/Cheese Naan, Shakes or Garam Gulab Jamun';
 
-// Complete Menu Category groups (MODEL_SERIES):
+// Complete 8-Page Menu Category groups (MODEL_SERIES):
 const MODEL_SERIES = [
-  { n: 'tandoori chicken|chicken tikka|seekh kabab|reshmi|kastoori|afgani|fish pakora|fish tikka|fish fry|fish fingers', w: 10, variants: [['Tandoori Chicken & Reshmi/Seekh Kabab', 5], ['Fish Tikka, Fish Fry & Fish Fingers', 5]] },
-  { n: 'butter chicken|karahi chicken|rara chicken|patiala|desi ghee|mutton rogan josh|keema mutton|fish curry',          w: 10, variants: [['Butter Chicken & Desi Ghee Karahi Chicken', 5], ['Mutton Rogan Josh & Keema Mutton Curry', 5]] },
-  { n: 'soya chaap|malai chaap|tandoori chaap|achari chaap|pudina chaap|masala chaap',                                    w: 9,  variants: [['Malai Chaap & Tandoori Soya Chaap', 5], ['Achari & Pudina Soya Chaap', 4]] },
-  { n: 'paneer tikka|mushroom tikka|dal makhani|shahi paneer|paneer lababdar|paneer dilruba|malai kofta',                 w: 9,  variants: [['Paneer Tikka Tiranga & Mushroom Stuffed Tikka', 4], ['Dal Makhani, Paneer Tikka Lababdar & Malai Kofta', 5]] },
-  { n: 'chilly chicken|lolly pop|chicken pakora|manchurian|spring roll|cheese finger|mushroom duplex|chopsuey',           w: 9,  variants: [['Chilly Chicken, Lolly Pop & Chicken Pakora', 5], ['Veg Spring Rolls, Cheese Chilly & Mushroom Duplex', 4]] },
-  { n: 'noodles|hakka|singapori|soup|manchow|sweet corn|hot & sour|rai hut special',                                      w: 8,  variants: [['Rai Hut Special Noodles & Manchow Soup', 5], ['Chicken Hakka Noodles & Sweet Corn Soup', 4]] },
-  { n: 'pizza|chilly paneer pizza|chicken salami|sandwich|jambo|pasta|masala fries',                                      w: 8,  variants: [['Rai Hut Special Pizza & Grilled Sandwiches', 5], ['Red/White Pasta & Masala Fries', 4]] },
-  { n: 'biryani|fried rice|keema naan|cheese naan|kulcha|makki ki roti|shake|kulfi|gulab jamun',                          w: 9,  variants: [['Chicken/Mutton Biryani & Keema Naan with Gravy', 5], ['Cheese Naan with Gravy, Shakes & Garam Gulab Jamun', 4]] },
+  { n: 'tandoori|tikka|kabab|fish|pakora|fry|fingers|chips|soya chaap',           w: 10, variants: [['Tandoori Chicken & Malai Chicken Tikka', 5], ['Fish Pakora, Fish Fry & Fish Fingers', 4], ['Malai & Tandoori Soya Chaap', 4]] },
+  { n: 'butter chicken|karahi chicken|rara|desi ghee|patiala|mutton|rogan josh',  w: 10, variants: [['Butter Chicken & Desi Ghee Karahi Chicken', 5], ['Mutton Rogan Josh & Keema Mutton Curry', 4]] },
+  { n: 'paneer|mushroom|dal makhani|kofta|channa|tiranga|lababdar|dilruba',       w: 9,  variants: [['Paneer Tikka Tiranga & Dal Makhani', 5], ['Paneer Lababdar & Malai Kofta', 4]] },
+  { n: 'chinese|manchurian|spring roll|chilly chicken|lolly pop|noodles|soup',    w: 9,  variants: [['Chilly Chicken, Spring Rolls & Mushroom Duplex', 4], ['Rai Hut Special Noodles & Manchow Soup', 4]] },
+  { n: 'pizza|sandwich|jambo|pasta|fries|biryani|naan|kulcha|makki',              w: 9,  variants: [['Rai Hut Special Pizza & Grilled Sandwich', 4], ['Chicken/Mutton Biryani & Keema Naan with Gravy', 5]] },
+  { n: 'shake|cold coffee|lemon soda|ice cream|kulfi|gulab jamun',                w: 8,  variants: [['Chocolate Shake, Cold Coffee & Garam Gulab Jamun', 5]] },
 ];
 
-// Dedicated Local SEO Keywords covering Gurdaspur, Kootan, Kunt, Shri Hargobindpur & Tanda Rd
+// Dedicated Local SEO Keywords covering Gurdaspur, Shri Hargobindpur, Tanda Rd, Kootan & Kunt
 const SEO_KEYWORDS = [
   'best Punjabi dhaba in Gurdaspur',
   'RAI HUT Dhaba Gurdaspur Punjab',
+  'best family restaurant on Gurdaspur Tanda Road',
   'butter chicken and naan on Tanda Road Gurdaspur',
   'soya chaap and tandoori chicken in Gurdaspur',
-  'family hall restaurant near Kootan Gurdaspur',
-  'best pizzas and grilled sandwiches in Gurdaspur 143527',
-  'mutton rogan josh and biryani in Gurdaspur',
-  'Chinese noodles and soup in Gurdaspur Punjab',
-  'paneer tikka and dal makhani near Hargobindpur Road',
-  'outdoor seating dhaba in Gurdaspur Punjab',
-  'keema naan and kulcha in Kunt Gurdaspur',
-  'budget friendly family restaurant in Gurdaspur',
   'fish fry and fish fingers on Tanda Road Gurdaspur',
-  'top rated dhaba on Shri Hargobindpur Road',
+  'mutton rogan josh and biryani in Gurdaspur',
+  'paneer tikka and dal makhani near Hargobindpur Road',
+  'best pizzas and grilled sandwiches in Gurdaspur 143527',
+  'Chinese noodles and soup in Gurdaspur Punjab',
+  'keema naan and kulcha in Kunt Gurdaspur',
   'best veg and non veg restaurant in Kootan Gurdaspur',
   'cold coffee shakes and gulab jamun in Gurdaspur',
+  'budget friendly family restaurant in Gurdaspur',
+  'top rated dhaba on Shri Hargobindpur Road',
+  'outdoor seating family dhaba in Gurdaspur Punjab',
 ];
 
 const KEYWORD_PLACEMENTS = [
@@ -132,128 +123,179 @@ const KEYWORD_PLACEMENTS = [
   'wherever it blends most naturally into a sentence',
 ];
 
-// Topics: id, prompt text, aur check regex — covering ALL 8 menu pages
+// Topics: id, prompt text, aur check regex — covering all 8 menu pages
 const TOPICS = {
   location: {
     id: 'location',
-    text: 'the convenient Gurdaspur highway location: easy to spot on Gurdaspur–Shri Hargobindpur–Tanda Rd in Kootan, Kunt, Punjab 143527 with family hall and outdoor seating',
-    must: /gurdaspur|hargobindpur|tanda|kootan|kunt|punjab|143527|outdoor|family hall|location|dhaba/i,
+    text: 'the convenient highway location on Gurdaspur–Shri Hargobindpur–Tanda Road in Kootan, Kunt, Punjab 143527 with easy access and open till 11 PM',
+    must: /gurdaspur|hargobindpur|tanda|kootan|kunt|punjab|143527|location|road|dhaba/i,
   },
   soya_chaap: {
     id: 'soya_chaap',
-    text: 'smoky Soya Chaap: Malai Chaap, Tandoori Chaap, Achari Chaap, Pudina Chaap and Masala Chaap served piping hot',
-    must: /chaap|malai chaap|tandoori chaap|achari|pudina|masala chaap|soya/i,
+    text: 'smoky Soya Chaap varieties: Malai Chaap, Tandoori Chaap, Achari Chaap, Pudina Chaap and Masala Chaap',
+    must: /chaap|soya|malai chaap|tandoori chaap|achari|pudina|masala chaap/i,
   },
   tandoor_nonveg_fish: {
     id: 'tandoor_nonveg_fish',
-    text: 'Tandoor Ke Angaro Se Non-Veg & Fish: Tandoori Chicken, Irani/Malai Chicken, Irani/Achari/Malai/Pudina/Haryali/Gulabi/Garlic Chicken Tikka, Seekh/Reshmi/Kastoori Kabab, Afgani Stuffed, Fish Pakora, Fish Tikka, Fish Fry, Fish Fingers, Fish Chilly, Fish + Chips and Fish Afgani',
-    must: /tandoori chicken|tikka|kabab|reshmi|kastoori|afgani|fish|pakora|fry|fingers|chips/i,
+    text: 'Tandoor Ke Angaro Se Non-Veg and Fish: Tandoori Chicken, Irani/Malai Chicken, Chicken Tikka variants, Seekh/Reshmi/Kastoori Kabab, Afgani Stuffed, Fish Pakora, Fish Tikka, Fish Fry, Fish Fingers, Fish + Chips and Fish Afgani',
+    must: /tandoori|tikka|kabab|reshmi|kastoori|afgani|fish|pakora|fry|fingers|chips/i,
   },
   indian_nonveg_mutton: {
     id: 'indian_nonveg_mutton',
-    text: 'rich Indian Non-Veg & Mutton: Butter Chicken, Karahi Chicken, Rara Chicken, Cream/Lemon/Palak/Kali Mirch/Taka Tak/Malai Korma/Hyderabadi/Patiala Chicken, Special Desi Ghee Chicken Masala & Karahi, Fish Curry/Tikka Butter Masala, Mutton Curry, Mutton Rogan Josh, Palak/Achari/Keema Mutton, Egg Bhurji and Masala Omelet',
-    must: /butter chicken|karahi chicken|rara|korma|patiala|desi ghee|mutton|rogan josh|keema|fish curry|egg bhurji|chicken|gravy/i,
+    text: 'rich Indian Non-Veg & Mutton mains: Butter Chicken, Karahi Chicken, Rara Chicken, Desi Ghee Chicken Masala & Karahi Chicken, Patiala Special, Mutton Rogan Josh, Palak/Achari/Keema Mutton Curry and Egg Bhurji',
+    must: /butter chicken|karahi|rara|desi ghee|patiala|mutton|rogan josh|keema|egg bhurji|curry/i,
   },
   veg_tandoor_mains: {
     id: 'veg_tandoor_mains',
-    text: 'Tandoor Ke Angaro Se Veg & Indian Veg Mains: Paneer Tikka (Achari/Irani/Malai/Pudina/Tiranga), Mushroom Tikka (Stuffed/Irani/Achari), Veg Seekh Kabab, Dal Fry/Handi/Makhani/Yellow Dal Tadka, Shahi/Karahi/Butter/Lababdar/Dilruba/Malai Methi Paneer, Mushroom Butter Masala, Malai/Palak Kofta, Palak Corn/Chana and Channa Paneer',
-    must: /paneer|mushroom|tikka|dal makhani|dal tadka|dal handi|shahi|lababdar|dilruba|kofta|channa|veg/i,
+    text: 'pure-veg Tandoor & Indian Veg Mains: Paneer Tikka Tiranga, Mushroom Stuffed Tikka, Veg Seekh Kabab, Dal Makhani, Yellow Dal Tadka, Shahi/Karahi/Lababdar/Dilruba/Malai Methi Paneer, Karahi Mushroom, Malai Kofta and Channa Paneer',
+    must: /paneer|mushroom|dal makhani|dal tadka|dal handi|kofta|channa|tikka|veg seekh/i,
   },
   chinese_starters: {
     id: 'chinese_starters',
-    text: 'Chinese Veg & Non-Veg starters: Veg/Cheese Manchurian, Veg Spring Rolls, Cheese Corn Roll, Veg Crispy, Veg/Cheese Cocktail Kabab, Cheese Finger, Golden Fried Baby Corn, Cheese/Mushroom Chilly, Mushroom Duplex, Chicken Corn Roll, American Chopsuey, Chicken Lolly Pop, Chicken Fry, Chilly Chicken (Boneless), Chicken Pakora Boneless, Golden Fry/Lemon/Garlic/Singapori Chicken',
-    must: /chilly|manchurian|lolly pop|spring roll|corn roll|chopsuey|cheese finger|baby corn|mushroom duplex|chicken pakora|chinese/i,
+    text: 'Chinese Veg & Non-Veg starters: Veg/Cheese Manchurian, Veg Spring Rolls, Cheese Finger, Golden Fried Baby Corn, Mushroom Duplex, Veg Crispy, Chicken Lolly Pop, Chilly Chicken (Bone/Boneless), Chicken Pakora Boneless and American Chopsuey',
+    must: /chilly|manchurian|lolly pop|spring roll|cheese finger|baby corn|mushroom duplex|chopsuey|chicken pakora|chinese/i,
   },
   noodles_soups: {
     id: 'noodles_soups',
-    text: 'Veg/Non-Veg Noodles & Hot Soups: Veg/Hakka/Chilly Garlic/Cheese/Mushroom/Rai Hut Special Noodles, Egg/Chicken/Singapori/Garlic Chicken Noodles, plus Tomato, Sweet Corn, Hot & Sour, Manchow, Cream and Rai Hut Special Veg/Chicken Soups',
+    text: 'Veg & Non-Veg Noodles (Hakka, Singapori, Chilly Garlic, Cheese, Mushroom, Rai Hut Special) and hot Veg/Chicken Soups (Tomato, Sweet Corn, Hot & Sour, Manchow, Cream, Rai Hut Special)',
     must: /noodles|hakka|singapori|chilly garlic|soup|manchow|sweet corn|hot.*sour|tomato soup/i,
   },
   pizza_sandwich_pasta: {
     id: 'pizza_sandwich_pasta',
-    text: 'Pizzas, Grilled Sandwiches, Pasta & Fries: Regular & Family Veg/Non-Veg Pizzas (Chilly Paneer, Cheese Corn, Veggie Delight, Five Topping, Chicken Salami/Sausage, Rai Hut Special Pizza), French/Masala Fries, Red/White Pasta and Veg/Cheese/Chilly Paneer/Chicken/Salami/Jambo Grilled Sandwiches',
+    text: 'Regular & Family Veg/Non-Veg Pizzas (Chilly Paneer, Cheese Corn, Veggie Delight, Five Topping, Chicken Salami/Sausage, Rai Hut Special Pizza), Grilled Sandwiches (Cheese, Chilly Paneer, Chicken, Salami, Jambo), Red/White Pasta and French/Masala Fries',
     must: /pizza|sandwich|jambo|pasta|fries|masala fries|salami|sausage/i,
   },
   biryani_breads_sides: {
     id: 'biryani_breads_sides',
-    text: 'Basmati Ka Khazana & Saath Main: Veg/Chicken/Mutton Biryani (with Gravy), Zeera/Veg/Cheese/Mushroom/Chicken Fried Rice, Makki Ki Roti, Missi Roti, Butter/Garlic/Pudina Naan, Lachha/Paneer Parantha, Onion/Garlic Kulcha, Cheese Naan with Gravy, Keema Naan with Gravy, Raita (Boondi/Pineapple/Mix Fruit) and Salads/Papad',
-    must: /biryani|fried rice|zeera rice|rice|naan|cheese naan|keema naan|kulcha|parantha|makki|missi|raita|salad|papad/i,
+    text: 'Basmati Ka Khazana & Saath Main Breads: Chicken/Mutton/Veg Biryani with Gravy, Fried Rice, Cheese/Keema Naan with Gravy, Garlic Pudina Naan, Onion Garlic Kulcha, Makki/Missi Roti, Lachha/Paneer Parantha, Raita, Salads and Masala Papad',
+    must: /biryani|fried rice|naan|kulcha|parantha|makki|missi|roti|raita|salad|papad/i,
   },
   shakes_desserts: {
     id: 'shakes_desserts',
-    text: 'Cold Drinks, Shakes, Ice Cream & Sweets: Fresh Lemon Soda, Khara Soda, Tea/Hot Coffee, Vanilla/Strawberry/Chocolate/Mango Shakes, Cold Coffee, Ice Cream (Butter Scotch, Kulfi, Kaju Kishmish, Mix Fruit) and hot Garam Gulab Jamun',
-    must: /shake|cold coffee|coffee|lemon soda|ice cream|kulfi|kaju kishmish|butter scotch|gulab jamun|cold drink/i,
+    text: 'Shakes, Drinks, Ice Cream & Sweets: Vanilla/Strawberry/Chocolate/Mango Shakes, Cold Coffee, Fresh Lemon Soda, Hot Coffee/Tea, Ice Cream (Butter Scotch, Kulfi, Kaju Kishmish, Mix Fruit) and hot Garam Gulab Jamun',
+    must: /shake|cold coffee|lemon soda|ice cream|kulfi|kaju kishmish|butter scotch|gulab jamun|coffee/i,
   },
   family_value: {
     id: 'family_value',
-    text: 'warm family hall, outdoor seating, all-you-can-eat comfort and pocket-friendly ₹200–400 value (do not mention exact rupee dish prices)',
-    must: /family|family hall|outdoor|seating|value|affordable|budget|service|staff|dhaba/i,
+    text: 'warm family hall, pleasant outdoor seating, attentive service and budget-friendly ₹200–400 dining for families and highway travellers (do not list exact dish prices)',
+    must: /family|family hall|outdoor|seating|service|budget|affordable|value|worth|staff/i,
   },
   repeat: {
     id: 'repeat',
-    text: 'regular Gurdaspur dining favourite: visited with family and friends and always come back for hot Punjabi & multi-cuisine food before 11 PM',
-    must: /again|regular|always|often|repeat|family|friends|recommend|gurdaspur/i,
+    text: 'trusted Gurdaspur dhaba favourite: stopped here with family and friends and would gladly visit RAI HUT Dhaba again',
+    must: /again|regular|always|often|repeat|family|friends|recommend|favourite|favorite/i,
   },
 };
 
-// Frontend rai-hut-dhaba-gurdaspur/app/page.js ke exact 13 synced short chip labels (with strict isolation & full menu details)
+// Frontend rai-hut-dhaba-gurdaspur/app/page.js ke exact 17 synced short chip labels (every single section of all 8 menu pages)
 const CHIPS = {
   'All': {
     id: 'chip_all',
-    text: 'overall Punjabi dhaba, family hall, North Indian, Tandoori, Soya Chaap, Chinese, Noodles, Pizzas, Sandwiches, Biryani, Naan and Shakes experience at RAI HUT Dhaba Gurdaspur',
-    must: /dhaba|chicken|mutton|paneer|chaap|noodles|pizza|sandwich|biryani|naan|gurdaspur|tanda|family/i,
+    text: 'overall Punjabi dhaba, family hall, North Indian, Tandoori, Fish, Mutton, Soya Chaap, Paneer/Dal, Chinese, Noodles, Soups, Pizzas, Sandwiches, Pasta, Fries, Biryani, Naan/Kulcha, Shakes and Ice Cream/Gulab Jamun experience at RAI HUT Dhaba Gurdaspur',
+    must: /dhaba|chicken|mutton|fish|paneer|chaap|noodles|soup|pizza|sandwich|pasta|biryani|naan|kulcha|shake|gulab jamun|gurdaspur|tanda|family/i,
   },
-  'Tandoori & Fish': {
-    id: 'chip_tandoori_fish',
-    text: 'Tandoor Ke Angaro Se Non-Veg & Fish: Tandoori Chicken, Irani/Malai Chicken, Chicken Tikka (Achari/Malai/Pudina/Haryali/Gulabi/Garlic), Seekh/Reshmi/Kastoori Kabab, Afgani Stuffed, Fish Pakora, Fish Tikka, Fish Fry, Fish Fingers, Fish Chilly, Fish + Chips and Fish Afgani',
-    must: /tandoori|tikka|kabab|reshmi|kastoori|afgani|fish|pakora|fry|fingers|chips/i,
-    forbid: /pizza|pasta|sandwich|noodles|gulab jamun|kulfi|milkshake/i,
-    strictRule: 'Focus strictly on Tandoori Non-Veg starters (Tandoori Chicken, Chicken Tikka variants, Seekh/Reshmi/Kastoori Kabab, Afgani Stuffed) and Fish starters (Fish Pakora, Fish Tikka, Fish Fry, Fish Fingers, Fish Chilly, Fish + Chips, Fish Afgani). Do NOT mention Pizza, Pasta, Sandwiches, Noodles, or Shakes.',
+  'Tandoori Chicken': {
+    id: 'chip_tandoori_chicken',
+    text: 'Tandoor Ke Angaro Se Non-Veg: Tandoori Chicken, Irani Chicken, Malai Chicken, Irani/Achari/Malai/Pudina/Onion/Haryali/Gulabi/Garlic Chicken Tikka, Chicken Seekh Kabab, Reshmi Kabab, Chicken Kastoori Kabab and Afgani Chicken Stuffed',
+    must: /tandoori|chicken tikka|irani|malai chicken|seekh kabab|reshmi|kastoori|afgani|haryali|gulabi|kabab/i,
+    forbid: /pizza|pasta|sandwich|noodles|gulab jamun|kulfi|milkshake|fish/i,
+    strictRule: 'Focus strictly on Tandoor Ke Angaro Se Non-Veg Chicken starters (Tandoori Chicken, Irani/Malai Chicken, Chicken Tikka variants, Seekh/Reshmi/Kastoori Kabab, Afgani Chicken Stuffed). Do NOT mention Fish, Pizza, Pasta, Sandwiches, Noodles, or Shakes.',
     personas: [
-      'a tandoori and fish lover in Gurdaspur who ordered Tandoori Chicken, Malai Chicken Tikka, Reshmi Kabab and Fish Fry, thrilled by the smoky charcoal flavour',
-      'a group of friends on Tanda Road sharing Fish Pakora, Fish Fingers and Chicken Seekh Kabab, lively and genuine tone',
+      'a tandoori lover in Gurdaspur who ordered Tandoori Chicken, Malai Chicken Tikka, Reshmi Kabab and Afgani Chicken Stuffed, thrilled by the smoky charcoal flavour',
     ],
     buyerLines: [
       'You ordered Tandoori Chicken, Malai Chicken Tikka and Reshmi Kabab right off the tandoor.',
-      'You tried Fish Pakora, Fish Tikka and Fish Fingers (8 Pcs) here.',
+      'You tried Chicken Seekh Kabab, Chicken Kastoori Kabab and Afgani Chicken Stuffed here.',
     ],
     openers: [
-      'start with ordering Tandoori Chicken, Chicken Tikka or Fish starters at RAI HUT Dhaba',
-      'start with the smoky charcoal flavour of their Tandoor Ke Angaro Se Non-Veg and Fish starters',
+      'start with ordering Tandoori Chicken, Chicken Tikka or Seekh Kabab at RAI HUT Dhaba',
+      'start with the smoky charcoal flavour of their Tandoor Ke Angaro Se Non-Veg starters',
     ],
     middleFlows: [
-      'highlight the juicy char on Tandoori Chicken, Seekh/Reshmi Kabab and crisp Fish Pakora / Fish Fry / Fish Fingers served hot with mint chutney',
+      'highlight the juicy char on Tandoori Chicken, Irani/Malai/Haryali/Garlic Chicken Tikka and Reshmi/Seekh Kababs served hot with mint chutney',
+    ],
+    seoKeywords: [
+      'soya chaap and tandoori chicken in Gurdaspur',
+      'RAI HUT Dhaba Gurdaspur Punjab',
+      'best Punjabi dhaba in Gurdaspur',
+    ],
+  },
+  'Fish Specials': {
+    id: 'chip_fish',
+    text: 'complete Fish menu: Fish Pakora, Fish Tikka, Fish Irani/Achari/Malai Tikka, Fish Fry, Fish Fingers (8 Pcs), Fish Chilly, Fish Garlic, Fish + Chips (8 Pcs), Fish Afgani, Fish Curry, Fish Tomato and Fish Tikka Butter Masala',
+    must: /fish|pakora|fish tikka|fish fry|fish fingers|fish chilly|fish \+ chips|fish chips|fish curry/i,
+    forbid: /pizza|pasta|sandwich|noodles|gulab jamun|kulfi|milkshake|mutton/i,
+    strictRule: 'Focus strictly on Fish dishes from the menu (Fish Pakora, Fish Tikka variants, Fish Fry, Fish Fingers, Fish Chilly, Fish Garlic, Fish + Chips, Fish Afgani, Fish Curry, Fish Tomato, Fish Tikka Butter Masala). Do NOT mention Mutton, Pizza, Pasta, Sandwiches, Noodles, or Shakes.',
+    personas: [
+      'a fish foodie in Gurdaspur who ordered Fish Pakora, Fish Fry, Fish Fingers and Fish Tikka on Tanda Road, impressed by the crisp non-oily fry and fresh taste',
+    ],
+    buyerLines: [
+      'You ordered Fish Pakora, Fish Fry and Fish Fingers (8 Pcs) here.',
+      'You tried Fish Malai Tikka, Fish + Chips and Fish Tikka Butter Masala.',
+    ],
+    openers: [
+      'start with ordering Fish Pakora, Fish Fry or Fish Tikka at RAI HUT Dhaba Gurdaspur',
+      'start with how fresh, crispy and well-spiced their Fish starters and Fish Curry tasted',
+    ],
+    middleFlows: [
+      'highlight the crisp coating on Fish Pakora, Fish Fingers and Fish + Chips alongside smoky Fish Irani/Achari/Malai Tikka and rich Fish Curry',
     ],
     seoKeywords: [
       'fish fry and fish fingers on Tanda Road Gurdaspur',
-      'soya chaap and tandoori chicken in Gurdaspur',
       'RAI HUT Dhaba Gurdaspur Punjab',
+      'best Punjabi dhaba in Gurdaspur',
     ],
   },
-  'Butter & Mutton': {
-    id: 'chip_butter_mutton',
-    text: 'rich Indian Non-Veg & Mutton mains: Butter Chicken, Karahi Chicken, Rara Chicken, Cream/Lemon/Palak/Kali Mirch/Patiala/Desi Ghee Chicken Masala, Fish Curry, Mutton Curry, Mutton Rogan Josh, Palak/Achari/Keema Mutton Curry and Egg Bhurji',
-    must: /butter chicken|karahi|rara|korma|patiala|desi ghee|mutton|rogan josh|keema|fish curry|egg bhurji/i,
-    forbid: /pizza|pasta|sandwich|noodles|milkshake|kulfi/i,
-    strictRule: 'Focus strictly on Indian Non-Veg & Mutton curries (Butter Chicken, Karahi/Rara/Desi Ghee/Patiala Chicken, Mutton Rogan Josh, Palak/Achari/Keema Mutton, Fish Curry — may briefly mention pairing with Naan or Roti). Do NOT mention Pizza, Pasta, Sandwiches, Noodles, or Shakes.',
+  'Butter & Karahi Chicken': {
+    id: 'chip_chicken_mains',
+    text: 'Indian Non-Veg Chicken mains (Bone & Boneless): Butter Chicken, Karahi Chicken, Chicken Do Piaza, Chicken Curry, Rara Chicken, Cream/Lemon/Palak Chicken, Chicken Kali Mirch Masala, Chicken Taka Tak, Chicken Malai Korma, Hyderabadi Chicken, Chicken Tikka Butter Masala, Keema Chicken Curry, Chicken Patiala Special, Special Desi Ghee Chicken Masala & Karahi Chicken, Egg Bhurji and Masala Omelet',
+    must: /butter chicken|karahi chicken|rara chicken|cream chicken|lemon chicken|palak chicken|kali mirch|taka tak|malai korma|hyderabadi|patiala|desi ghee|egg bhurji|omelet/i,
+    forbid: /pizza|pasta|sandwich|noodles|milkshake|kulfi|mutton/i,
+    strictRule: 'Focus strictly on Indian Non-Veg Chicken curries (Butter Chicken, Karahi/Rara/Cream/Lemon/Palak/Kali Mirch/Malai Korma/Hyderabadi/Patiala/Desi Ghee Chicken, Egg Bhurji — may briefly mention pairing with Naan or Roti). Do NOT mention Mutton, Pizza, Pasta, Sandwiches, Noodles, or Shakes.',
     personas: [
-      'a Punjabi food lover in Gurdaspur who ordered Butter Chicken, Desi Ghee Karahi Chicken and Mutton Rogan Josh, deeply satisfied with the rich authentic gravy',
+      'a Punjabi food lover in Gurdaspur who ordered Butter Chicken, Special Desi Ghee Karahi Chicken and Chicken Patiala Special, deeply satisfied with the rich gravy',
     ],
     buyerLines: [
-      'You ordered Butter Chicken, Special Desi Ghee Karahi Chicken and Mutton Rogan Josh with Garlic Naan.',
-      'You tried Rara Chicken, Chicken Patiala Special and Keema Mutton Curry here.',
+      'You ordered Butter Chicken, Special Desi Ghee Karahi Chicken and Rara Chicken with Garlic Naan.',
+      'You tried Chicken Kali Mirch Masala, Chicken Malai Korma and Chicken Patiala Special here.',
     ],
     openers: [
-      'start with ordering Butter Chicken, Desi Ghee Karahi Chicken or Mutton Rogan Josh at RAI HUT Dhaba',
-      'start with how rich, tender and authentic the Punjabi non-veg gravies tasted',
+      'start with ordering Butter Chicken or Special Desi Ghee Karahi Chicken at RAI HUT Dhaba',
+      'start with how rich, creamy and authentic the Punjabi chicken gravies tasted',
     ],
     middleFlows: [
-      'highlight the rich creamy Butter Chicken, bold Desi Ghee Karahi Chicken and tender Mutton Rogan Josh / Keema Mutton Curry',
+      'highlight the velvety Butter Chicken, bold Desi Ghee Karahi Chicken, Rara Chicken and tender boneless options like Chicken Tikka Butter Masala',
     ],
     seoKeywords: [
       'butter chicken and naan on Tanda Road Gurdaspur',
+      'RAI HUT Dhaba Gurdaspur Punjab',
+      'best Punjabi dhaba in Gurdaspur',
+    ],
+  },
+  'Mutton Specials': {
+    id: 'chip_mutton',
+    text: 'slow-cooked Mutton mains: Mutton Curry, Mutton Rogan Josh, Palak Mutton, Mutton Do Piaza, Mutton Achari, Mutton Masala and Keema Mutton Curry',
+    must: /mutton|rogan josh|palak mutton|mutton achari|keema mutton/i,
+    forbid: /pizza|pasta|sandwich|noodles|milkshake|kulfi|fish/i,
+    strictRule: 'Focus strictly on Mutton mains from the menu (Mutton Curry, Mutton Rogan Josh, Palak Mutton, Mutton Do Piaza, Mutton Achari, Mutton Masala, Keema Mutton Curry — may briefly mention pairing with Naan/Roti). Do NOT mention Fish, Pizza, Pasta, Sandwiches, Noodles, or Shakes.',
+    personas: [
+      'a mutton lover in Gurdaspur who ordered Mutton Rogan Josh, Mutton Achari and Keema Mutton Curry, thrilled with the tender slow-cooked meat and rich Punjabi masala',
+    ],
+    buyerLines: [
+      'You ordered Mutton Rogan Josh and Keema Mutton Curry with hot Naan here.',
+      'You tried Palak Mutton, Mutton Do Piaza and Mutton Achari at RAI HUT Dhaba.',
+    ],
+    openers: [
+      'start with ordering Mutton Rogan Josh or Mutton Curry at RAI HUT Dhaba Gurdaspur',
+      'start with how tender, well-cooked and flavourful the Mutton gravies tasted',
+    ],
+    middleFlows: [
+      'highlight the rich authentic spices in Mutton Rogan Josh, Palak Mutton, Mutton Achari and Keema Mutton Curry',
+    ],
+    seoKeywords: [
       'mutton rogan josh and biryani in Gurdaspur',
       'RAI HUT Dhaba Gurdaspur Punjab',
+      'best Punjabi dhaba in Gurdaspur',
     ],
   },
   'Soya Chaap': {
@@ -281,25 +323,24 @@ const CHIPS = {
       'best Punjabi dhaba in Gurdaspur',
     ],
   },
-  'Paneer & Dal': {
-    id: 'chip_paneer_dal',
-    text: 'Tandoor Veg & Indian Veg Mains: Paneer Tikka (Achari/Irani/Malai/Pudina/Tiranga), Mushroom Stuffed Tikka, Veg Seekh Kabab, Dal Fry/Handi/Makhani/Yellow Dal Tadka, Shahi/Karahi/Butter/Lababdar/Dilruba/Malai Methi Paneer, Karahi Mushroom, Malai/Palak Kofta, Palak Corn and Channa Paneer',
-    must: /paneer|mushroom|dal makhani|dal tadka|dal handi|dal fry|kofta|channa|tikka|veg seekh/i,
+  'Tandoori Paneer & Mushroom': {
+    id: 'chip_tandoori_veg',
+    text: 'Tandoor Ke Angaro Se Veg: Paneer Tikka, Paneer Achari/Irani/Malai/Pudina Tikka, Paneer Tikka Tiranga, Mushroom Tikka, Mushroom Achari/Pudina/Stuffed/Irani Tikka and Veg Seekh Kabab',
+    must: /paneer tikka|tiranga|mushroom tikka|stuffed|veg seekh|tandoor/i,
     forbid: /mutton|fish|chicken|egg|pizza|pasta|noodles/i,
-    strictRule: 'Focus strictly on Pure-Veg Tandoor & Indian Veg Mains (Paneer Tikka Tiranga, Mushroom Stuffed Tikka, Dal Makhani, Yellow Dal Tadka, Shahi/Karahi/Lababdar/Dilruba Paneer, Malai Kofta, Channa Paneer). NEVER mention chicken, mutton, fish, egg, pizza, or noodles.',
+    strictRule: 'Focus strictly on Tandoor Ke Angaro Se Veg starters (Paneer Tikka variants, Paneer Tikka Tiranga, Mushroom Tikka variants, Mushroom Stuffed Tikka, Veg Seekh Kabab). NEVER mention chicken, mutton, fish, egg, pizza, or noodles.',
     personas: [
-      'a vegetarian family diner in Gurdaspur who loved the Dal Makhani, Paneer Tikka Lababdar, Paneer Tikka Tiranga and Malai Kofta',
+      'a vegetarian starter fan in Gurdaspur who ordered Paneer Tikka Tiranga, Paneer Malai Tikka, Mushroom Stuffed Tikka and Veg Seekh Kabab',
     ],
     buyerLines: [
-      'You ordered Paneer Tikka Tiranga, Dal Makhani and Paneer Tikka Lababdar with family.',
-      'You had Mushroom Stuffed Tikka, Malai Kofta and Paneer Malai Methi here.',
+      'You ordered Paneer Tikka Tiranga, Mushroom Stuffed Tikka and Veg Seekh Kabab here.',
     ],
     openers: [
-      'start with ordering Paneer Tikka, Dal Makhani or Veg mains at RAI HUT Dhaba Gurdaspur',
-      'start with how soft the paneer and rich the Dal Makhani and Veg gravies tasted',
+      'start with ordering Paneer Tikka Tiranga or Mushroom Stuffed Tikka at RAI HUT Dhaba',
+      'start with how smoky and soft the veg tandoori starters came out off the grill',
     ],
     middleFlows: [
-      'highlight the creamy Dal Makhani, flavourful Paneer Tikka Lababdar / Dilruba, smoky Paneer/Mushroom Tikka and soft Malai Kofta',
+      'highlight the juicy charred Paneer Achari/Irani/Malai/Pudina Tikka, Mushroom Stuffed Tikka and Veg Seekh Kabab',
     ],
     seoKeywords: [
       'paneer tikka and dal makhani near Hargobindpur Road',
@@ -307,25 +348,51 @@ const CHIPS = {
       'RAI HUT Dhaba Gurdaspur Punjab',
     ],
   },
-  'Chinese & Rolls': {
-    id: 'chip_chinese',
-    text: 'Chinese Veg & Non-Veg starters: Veg/Cheese Manchurian, Veg Spring Rolls, Cheese Corn Roll, Veg Crispy, Cheese Cocktail Kabab, Cheese Finger, Golden Fried Baby Corn, Cheese/Mushroom Chilly, Mushroom Duplex, Chicken Corn Roll, American Chopsuey, Chicken Lolly Pop, Chicken Pakora Boneless, Chilly/Lemon/Garlic/Singapori Chicken',
-    must: /chilly|manchurian|lolly pop|spring roll|corn roll|chopsuey|cheese finger|baby corn|mushroom duplex|chicken pakora|veg crispy|chinese/i,
-    forbid: /mutton|rogan josh|dal makhani|pizza|biryani|gulab jamun/i,
-    strictRule: 'Focus strictly on Chinese Veg & Non-Veg starters (Manchurian, Spring Rolls, Cheese/Chicken Corn Roll, Veg Crispy, Cheese Finger, Golden Fried Baby Corn, Mushroom Duplex, Chopsuey, Chicken Lolly Pop, Chilly Chicken, Chicken Pakora Boneless). Do NOT mention Mutton, Dal Makhani, Pizza, or Biryani.',
+  'Dal & Veg Mains': {
+    id: 'chip_veg_mains',
+    text: 'Indian Veg Mains: Dal Fry, Dal Handi, Dal Makhani, Yellow Dal Tadka, Paneer Bhurji/Tomato/Pasanda/Mutter/Palak/Shahi/Karahi/Taka Tak/Butter Masala/Tikka Lababdar/Dilruba/Malai Methi, Mushroom Mutter/Do Piaza/Butter Masala/Karahi, Malai Kofta, Palak Kofta/Corn/Chana, Mix Veg, Karahi Veg, Veg Butter Masala, Channa Masala and Channa Paneer',
+    must: /dal makhani|dal tadka|dal handi|dal fry|paneer|mushroom|kofta|palak corn|palak chana|mix veg|channa/i,
+    forbid: /mutton|fish|chicken|egg|pizza|pasta|noodles/i,
+    strictRule: 'Focus strictly on Pure-Veg Indian Mains (Dal Makhani/Handi/Tadka, Shahi/Karahi/Lababdar/Dilruba/Malai Methi Paneer, Karahi Mushroom, Malai Kofta, Palak Corn/Chana, Channa Paneer). NEVER mention chicken, mutton, fish, egg, pizza, or noodles.',
     personas: [
-      'friends hanging out at RAI HUT Dhaba sharing Veg Spring Rolls, Cheese Finger, Mushroom Duplex, Chilly Chicken and Chicken Lolly Pop, upbeat tone',
+      'a vegetarian family diner in Gurdaspur who loved the Dal Makhani, Paneer Tikka Lababdar, Paneer Dilruba, Karahi Mushroom and Malai Kofta',
     ],
     buyerLines: [
-      'You ordered Chilly Chicken Boneless, Chicken Lolly Pop and American Chopsuey.',
-      'You shared Veg Spring Rolls, Cheese Chilly, Cheese Finger and Mushroom Duplex.',
+      'You ordered Dal Makhani, Paneer Tikka Lababdar and Malai Kofta with family.',
+      'You had Yellow Dal Tadka, Paneer Malai Methi, Karahi Mushroom and Channa Paneer here.',
     ],
     openers: [
-      'start with ordering Chinese starters like Chilly Chicken, Spring Rolls or Mushroom Duplex here',
+      'start with ordering Dal Makhani, Paneer Lababdar or Malai Kofta at RAI HUT Dhaba Gurdaspur',
+      'start with how rich and homestyle the vegetarian curries and dals tasted',
+    ],
+    middleFlows: [
+      'highlight the creamy Dal Makhani / Dal Handi, rich Paneer Dilruba / Butter Masala, Karahi Mushroom and soft Malai Kofta',
+    ],
+    seoKeywords: [
+      'paneer tikka and dal makhani near Hargobindpur Road',
+      'best veg and non veg restaurant in Kootan Gurdaspur',
+      'RAI HUT Dhaba Gurdaspur Punjab',
+    ],
+  },
+  'Chinese Veg & Non-Veg': {
+    id: 'chip_chinese',
+    text: 'Chinese Veg & Non-Veg starters: Veg/Cheese Manchurian, Veg Spring Rolls (10 Pcs), Cheese Corn Roll, Veg Crispy, Veg/Cheese Cocktail Kabab, Veg/Cheese Chopsuey, Cheese Finger, Golden Fried Baby Corn, Garlic Cheese, Cheese/Mushroom Chilly, Mushroom Duplex, Chicken Corn Roll, American Chopsuey, Chicken Lolly Pop, Chicken Manchurian, Chicken Fry, Chilly Chicken (Bone/Boneless), Chicken Pakora Boneless, Golden Fry/Lemon/Garlic/Singapori Chicken',
+    must: /chilly|manchurian|lolly pop|spring roll|corn roll|chopsuey|cheese finger|baby corn|mushroom duplex|chicken pakora|veg crispy|cocktail kabab|chinese/i,
+    forbid: /mutton|rogan josh|dal makhani|pizza|biryani|gulab jamun/i,
+    strictRule: 'Focus strictly on Chinese Veg & Non-Veg starters (Manchurian, Spring Rolls, Cheese/Chicken Corn Roll, Veg Crispy, Cocktail Kabab, Cheese Finger, Golden Fried Baby Corn, Mushroom Duplex, Chopsuey, Chicken Lolly Pop, Chilly Chicken, Chicken Pakora Boneless, Golden Fry/Garlic/Singapori Chicken). Do NOT mention Mutton, Dal Makhani, Pizza, or Biryani.',
+    personas: [
+      'friends hanging out at RAI HUT Dhaba sharing Veg Spring Rolls, Cheese Finger, Mushroom Duplex, Chilly Chicken Boneless and Chicken Lolly Pop, upbeat tone',
+    ],
+    buyerLines: [
+      'You ordered Chilly Chicken Boneless, Chicken Lolly Pop, Chicken Pakora Boneless and American Chopsuey.',
+      'You shared Veg Spring Rolls (10 Pcs), Cheese Finger, Golden Fried Baby Corn and Mushroom Duplex.',
+    ],
+    openers: [
+      'start with ordering Chinese starters like Chilly Chicken, Spring Rolls, Cheese Finger or Mushroom Duplex here',
       'start with how crispy, saucy and well-seasoned the Chinese veg and non-veg starters tasted',
     ],
     middleFlows: [
-      'highlight the crunchy Veg Spring Rolls, Cheese Finger, Golden Fried Baby Corn and zesty Chilly Chicken / Chicken Lolly Pop',
+      'highlight the crunchy Veg Spring Rolls, Cheese Finger, Golden Fried Baby Corn, Mushroom Duplex and zesty Chilly Chicken / Chicken Lolly Pop',
     ],
     seoKeywords: [
       'Chinese noodles and soup in Gurdaspur Punjab',
@@ -335,23 +402,23 @@ const CHIPS = {
   },
   'Noodles & Soups': {
     id: 'chip_noodles_soup',
-    text: 'Veg & Non-Veg Noodles (Hakka, Chilly Garlic, Cheese, Mushroom, Egg, Chicken, Singapori, Rai Hut Special) and hot Veg/Chicken Soups (Tomato, Sweet Corn, Hot & Sour, Manchow, Cream, Rai Hut Special)',
+    text: 'Veg & Non-Veg Noodles (Veg/Hakka/Chilly Garlic/Cheese/Mushroom/Rai Hut Special Noodles, Egg/Chicken/Singapori/Hakka/Garlic Chicken/Rai Hut Special Chicken Noodles) and Veg & Non-Veg Soups (Tomato, Sweet Corn, Hot & Sour, Manchow, Plain, Cream, Rai Hut Special Soup)',
     must: /noodles|hakka|singapori|chilly garlic|soup|manchow|sweet corn|hot.*sour|tomato soup/i,
     forbid: /mutton|rogan josh|dal makhani|pizza|biryani|gulab jamun/i,
     strictRule: 'Focus strictly on Veg/Non-Veg Noodles and Veg/Non-Veg Soups from the menu. Do NOT mention Mutton, Dal Makhani, Pizza, or Biryani.',
     personas: [
-      'a diner in Gurdaspur who loved starting with hot Manchow / Sweet Corn Soup followed by Rai Hut Special Noodles and Chicken Hakka Noodles',
+      'a diner in Gurdaspur who loved starting with hot Manchow / Sweet Corn / Rai Hut Special Soup followed by Chicken Hakka Noodles and Rai Hut Special Noodles',
     ],
     buyerLines: [
       'You ordered Chicken Manchow Soup and Rai Hut Special Chicken Noodles.',
-      'You had Veg Hot & Sour Soup and Veg Chilly Garlic / Hakka Noodles here.',
+      'You had Veg Hot & Sour Soup, Tomato Soup and Veg Chilly Garlic / Cheese Noodles here.',
     ],
     openers: [
       'start with ordering hot Manchow or Sweet Corn Soup and Noodles at RAI HUT Dhaba',
       'start with how flavourful and wok-tossed the Rai Hut Special Noodles tasted',
     ],
     middleFlows: [
-      'mention the comforting warmth of Veg/Chicken Manchow and Sweet Corn Soup alongside non-sticky Hakka, Singapori and Chilly Garlic Noodles',
+      'mention the comforting warmth of Veg/Chicken Manchow, Hot & Sour and Sweet Corn Soup alongside non-sticky Hakka, Singapori and Chilly Garlic Noodles',
     ],
     seoKeywords: [
       'Chinese noodles and soup in Gurdaspur Punjab',
@@ -359,25 +426,25 @@ const CHIPS = {
       'top rated dhaba on Shri Hargobindpur Road',
     ],
   },
-  'Pizzas & Pasta': {
-    id: 'chip_pizza_pasta',
-    text: 'Regular & Family Veg/Non-Veg Pizzas (Chilly Paneer, Cheese Corn, Veggie Delight, Five Topping, Chicken Salami/Sausage, Rai Hut Special Pizza), Grilled Sandwiches (Cheese, Chilly Paneer, Chicken, Salami, Jambo), Red/White Pasta and French/Masala Fries',
-    must: /pizza|sandwich|jambo|pasta|fries|masala fries|salami|sausage/i,
-    forbid: /mutton|rogan josh|dal makhani|fish curry|biryani|makki/i,
-    strictRule: 'Focus strictly on Veg & Non-Veg Pizzas, Grilled Sandwiches, Red/White Pasta and French/Masala Fries. Do NOT mention Mutton, Dal Makhani, Fish Curry, or Biryani.',
+  'Veg & Non-Veg Pizzas': {
+    id: 'chip_pizzas',
+    text: 'Regular & Family Veg and Non-Veg Pizzas: Onion Tomato, Onion Capsicum, Cheese Tomato, Mix Veg, Chilly Paneer, Plain Cheese, Special Paneer, Cheese Corn, Onion Mushroom Capsicum, Veggie Delight, Five Topping, Special Mushroom, Rai Hut Special Pizza, Chicken Capsicum/Corn Cheese, Onion/Chilly Chicken, Chicken Salami/Sausage Cheese and Chicken Delight Pizza',
+    must: /pizza|chilly paneer pizza|cheese corn|veggie delight|five topping|salami|sausage|chicken delight|rai hut special/i,
+    forbid: /mutton|rogan josh|dal makhani|fish curry|biryani|makki|noodles/i,
+    strictRule: 'Focus strictly on Regular & Family Veg and Non-Veg Pizzas from the menu. Do NOT mention Mutton, Dal Makhani, Fish Curry, Biryani, or Noodles.',
     personas: [
-      'college friends or a family with kids in Gurdaspur enjoying Rai Hut Special Pizza, Chilly Paneer Grilled Sandwich, White Pasta and Masala Fries',
+      'friends or a family with kids in Gurdaspur enjoying Regular & Family Chilly Paneer Pizza, Chicken Salami Cheese Pizza and Rai Hut Special Pizza',
     ],
     buyerLines: [
-      'You ordered Rai Hut Special Pizza, White Pasta and Masala Fries.',
-      'You tried Chicken Salami Cheese Pizza and Chicken Jambo Grilled Sandwich here.',
+      'You ordered Family-size Rai Hut Special Pizza and Chilly Paneer Pizza here.',
+      'You tried Chicken Salami Cheese Pizza, Chicken Sausage Corn Pizza and Veggie Delight Pizza.',
     ],
     openers: [
-      'start with ordering Pizzas, Grilled Sandwiches or Pasta at RAI HUT Dhaba in Gurdaspur',
-      'start with how cheesy and loaded the Regular/Family pizzas and Jambo grilled sandwiches tasted',
+      'start with ordering Veg or Non-Veg Pizzas at RAI HUT Dhaba in Gurdaspur',
+      'start with how cheesy and generously topped the Regular and Family pizzas tasted',
     ],
     middleFlows: [
-      'highlight the crisp crust and generous toppings on Chilly Paneer / Chicken Delight / Rai Hut Special Pizza alongside creamy Red/White Pasta and crisp Grilled Sandwiches',
+      'highlight the crisp crust and loaded toppings on Chilly Paneer, Cheese Corn, Five Topping, Chicken Salami/Sausage and Rai Hut Special Pizza',
     ],
     seoKeywords: [
       'best pizzas and grilled sandwiches in Gurdaspur 143527',
@@ -385,9 +452,35 @@ const CHIPS = {
       'budget friendly family restaurant in Gurdaspur',
     ],
   },
-  'Biryani & Rice': {
+  'Sandwiches, Pasta & Fries': {
+    id: 'chip_sandwiches_pasta',
+    text: 'Quick Bites, Pasta & Grilled Sandwiches: French Fries, Masala Fries, Red Pasta, White Pasta (Veg/Non-Veg), Veg/Plain Cheese/Cheese/Mushroom/Chilly Paneer/Veg Jambo/Rai Hut Special Grilled Sandwiches, and Egg/Chicken/Sausage/Salami/Chicken Jambo/Rai Hut Special Non-Veg Grilled Sandwiches',
+    must: /sandwich|jambo|pasta|red pasta|white pasta|fries|french fries|masala fries/i,
+    forbid: /mutton|rogan josh|dal makhani|fish curry|biryani|makki/i,
+    strictRule: 'Focus strictly on Grilled Sandwiches (Veg & Non-Veg, Jambo, Chilly Paneer, Salami, Rai Hut Special), Red/White Pasta and French/Masala Fries. Do NOT mention Mutton, Dal Makhani, Fish Curry, or Biryani.',
+    personas: [
+      'a college student or evening snacker in Gurdaspur who loved the crisp Chilly Paneer & Chicken Jambo Grilled Sandwiches, creamy White Pasta and Masala Fries',
+    ],
+    buyerLines: [
+      'You ordered Chilly Paneer Grilled Sandwich, White Pasta and Masala Fries here.',
+      'You tried Chicken Jambo Grilled Sandwich, Salami Grilled Sandwich and Red Pasta.',
+    ],
+    openers: [
+      'start with ordering Grilled Sandwiches, Pasta or Masala Fries at RAI HUT Dhaba',
+      'start with how crispy and loaded the Veg and Chicken Jambo Grilled Sandwiches tasted',
+    ],
+    middleFlows: [
+      'highlight the golden crispness of the Cheese/Chilly Paneer/Chicken Jambo Grilled Sandwiches paired with creamy White/Red Pasta and spiced Masala Fries',
+    ],
+    seoKeywords: [
+      'best pizzas and grilled sandwiches in Gurdaspur 143527',
+      'RAI HUT Dhaba Gurdaspur Punjab',
+      'budget friendly family restaurant in Gurdaspur',
+    ],
+  },
+  'Biryani & Fried Rice': {
     id: 'chip_biryani',
-    text: 'Basmati Ka Khazana: Chicken Biryani (with Gravy), Mutton Biryani (with Gravy), Veg Biryani (with Gravy), Zeera Rice and Veg/Cheese/Mushroom/Chicken Fried Rice',
+    text: 'Basmati Ka Khazana: Plain Rice, Zeera Rice, Veg/Cheese/Mushroom/Chicken Fried Rice, Veg Biryani (with Gravy), Chicken Biryani (with Gravy) and Mutton Biryani (with Gravy)',
     must: /biryani|fried rice|zeera rice|rice|basmati/i,
     forbid: /pizza|pasta|sandwich|milkshake|kulfi/i,
     strictRule: 'Focus strictly on Basmati Ka Khazana (Chicken/Mutton/Veg Biryani with Gravy, Zeera Rice, Veg/Cheese/Mushroom/Chicken Fried Rice). Do NOT mention Pizza, Pasta, Sandwiches, or Shakes.',
@@ -395,15 +488,15 @@ const CHIPS = {
       'a biryani fan in Gurdaspur who loved the aromatic Chicken Biryani and Mutton Biryani served with rich gravy',
     ],
     buyerLines: [
-      'You ordered Chicken Biryani (with Gravy) and Mutton Biryani here.',
-      'You tried Veg Biryani (with Gravy) and Cheese/Mushroom Fried Rice.',
+      'You ordered Chicken Biryani (with Gravy) and Mutton Biryani (with Gravy) here.',
+      'You tried Veg Biryani (with Gravy) and Cheese/Mushroom/Chicken Fried Rice.',
     ],
     openers: [
       'start with ordering Chicken Biryani, Mutton Biryani or Fried Rice at RAI HUT Dhaba',
       'start with the fragrant long-grain basmati rice and tasty gravy served with their Biryani',
     ],
     middleFlows: [
-      'highlight the aromatic spices, tender meat and rich side gravy that made the Chicken/Mutton/Veg Biryani super filling',
+      'highlight the aromatic spices, tender meat and rich side gravy that made the Chicken/Mutton/Veg Biryani and Fried Rice super filling',
     ],
     seoKeywords: [
       'mutton rogan josh and biryani in Gurdaspur',
@@ -411,25 +504,25 @@ const CHIPS = {
       'best Punjabi dhaba in Gurdaspur',
     ],
   },
-  'Naan & Kulcha': {
+  'Naan, Kulcha & Roti': {
     id: 'chip_breads',
-    text: 'Saath Main Breads & Sides: Butter/Garlic/Garlic Pudina Naan, Onion/Onion Garlic Kulcha, Cheese Naan with Gravy, Keema Naan with Gravy, Makki Ki Roti, Missi Roti, Lachha/Paneer/Mix Parantha with Curd, plus Raita, Russian/Punjabi Salad and Masala Papad',
-    must: /naan|cheese naan|keema naan|kulcha|parantha|makki|missi|roti|raita|salad|papad/i,
+    text: 'Saath Main Breads, Raita, Salads & Papad: Plain/Butter Roti, Makki Ki Roti, Missi Roti, Plain/Butter/Garlic/Garlic Pudina Naan, Lachha/Paneer/Mix Parantha with Curd, Onion/Onion Garlic Kulcha, Cheese Naan with Gravy, Keema Naan with Gravy, Mix/Boondi/Pineapple/Mix Fruit Raita, Green/Kachumber/Cream/Russian/Punjabi Salad, Sirka Onion, Masala/Fry Papad and Peanuts Masala',
+    must: /naan|cheese naan|keema naan|kulcha|parantha|makki|missi|roti|raita|salad|papad|sirka onion|peanuts/i,
     forbid: /pizza|pasta|noodles|milkshake|kulfi/i,
-    strictRule: 'Focus strictly on Saath Main Breads (Butter/Garlic/Pudina Naan, Cheese Naan with Gravy, Keema Naan with Gravy, Onion/Garlic Kulcha, Makki Ki Roti, Missi Roti, Lachha/Paneer Parantha) and Raita/Salad/Papad. Do NOT mention Pizza, Pasta, Noodles, or Shakes.',
+    strictRule: 'Focus strictly on Saath Main Breads (Butter/Garlic/Pudina Naan, Cheese Naan with Gravy, Keema Naan with Gravy, Onion/Garlic Kulcha, Makki Ki Roti, Missi Roti, Lachha/Paneer/Mix Parantha) and Raita/Salads/Papad/Sirka Onion. Do NOT mention Pizza, Pasta, Noodles, or Shakes.',
     personas: [
-      'a Punjabi foodie in Gurdaspur who loved the crisp Onion Garlic Kulcha, Cheese Naan with Gravy, Keema Naan with Gravy and Makki Ki Roti',
+      'a Punjabi foodie in Gurdaspur who loved the crisp Onion Garlic Kulcha, Cheese Naan with Gravy, Keema Naan with Gravy, Makki Ki Roti and Punjabi/Russian Salad',
     ],
     buyerLines: [
       'You ordered Keema Naan with Gravy, Cheese Naan with Gravy and Onion Garlic Kulcha.',
-      'You had Makki Ki Roti, Missi Roti, Boondi Raita and Masala Papad here.',
+      'You had Makki Ki Roti, Missi Roti, Pineapple/Boondi Raita, Sirka Onion and Masala Papad here.',
     ],
     openers: [
       'start with how crisp and well-stuffed the Cheese Naan, Keema Naan with Gravy and Kulchas tasted',
       'start with loving the fresh tandoori breads like Garlic Pudina Naan, Makki Ki Roti and Lachha Parantha',
     ],
     middleFlows: [
-      'mention how freshly baked the Naans, Onion Garlic Kulcha and Paranthas arrived alongside refreshing Pineapple/Boondi Raita and Sirka Onion',
+      'mention how freshly baked the Naans, Onion Garlic Kulcha and Paranthas arrived alongside refreshing Pineapple/Boondi Raita, Russian/Punjabi Salad and Masala Papad',
     ],
     seoKeywords: [
       'keema naan and kulcha in Kunt Gurdaspur',
@@ -437,24 +530,24 @@ const CHIPS = {
       'RAI HUT Dhaba Gurdaspur Punjab',
     ],
   },
-  'Shakes & Sweets': {
-    id: 'chip_shakes_sweets',
-    text: 'Cold Drinks, Shakes, Ice Cream & Sweets: Vanilla/Strawberry/Chocolate/Mango Shakes, Cold Coffee, Fresh Lemon Soda, Hot Coffee/Tea, Ice Cream (Butter Scotch, Kulfi, Kaju Kishmish, Mix Fruit) and hot Garam Gulab Jamun',
-    must: /shake|cold coffee|coffee|lemon soda|ice cream|kulfi|kaju kishmish|butter scotch|gulab jamun|cold drink/i,
+  'Shakes, Coffee & Drinks': {
+    id: 'chip_shakes_drinks',
+    text: 'Cold Drinks & Shakes: Vanilla Shake, Strawberry Shake, Chocolate Shake, Mango Shake, Cold Coffee, Fresh Lemon Soda, Khara Soda, Red Bull, Hot Coffee, Tea and chilled Cold Drinks',
+    must: /shake|vanilla|strawberry|chocolate|mango|cold coffee|hot coffee|tea|lemon soda|khara soda|cold drink/i,
     forbid: /mutton|fish curry|keema|rogan josh/i,
-    strictRule: 'Focus strictly on Shakes, Cold Coffee, Fresh Lemon Soda, Tea/Coffee, Ice Cream (Kulfi, Kaju Kishmish, Butter Scotch) and Garam Gulab Jamun. Do NOT mention Mutton, Fish Curry, or Keema.',
+    strictRule: 'Focus strictly on Shakes (Vanilla, Strawberry, Chocolate, Mango), Cold Coffee, Fresh Lemon Soda, Khara Soda, Hot Coffee, Tea and Cold Drinks. Do NOT mention Mutton, Fish Curry, or Keema.',
     personas: [
-      'a dessert and beverage lover in Gurdaspur who finished dinner with thick Chocolate/Mango Shake, Cold Coffee, Kulfi and hot Garam Gulab Jamun',
+      'a traveller or young diner in Gurdaspur who loved the thick Chocolate/Mango Shake, chilled Cold Coffee and refreshing Fresh Lemon Soda',
     ],
     buyerLines: [
-      'You ordered Chocolate Shake, Cold Coffee and hot Garam Gulab Jamun (2 Pcs).',
-      'You tried Fresh Lemon Soda, Kulfi and Kaju Kishmish Ice Cream here.',
+      'You ordered Chocolate Shake, Mango Shake and chilled Cold Coffee here.',
+      'You tried Fresh Lemon Soda, Hot Coffee and Tea during a highway stop.',
     ],
     openers: [
-      'start with enjoying thick Shakes, Cold Coffee or hot Garam Gulab Jamun at RAI HUT Dhaba',
+      'start with enjoying thick Shakes, Cold Coffee or Fresh Lemon Soda at RAI HUT Dhaba',
     ],
     middleFlows: [
-      'highlight the thick creamy shakes, refreshing Fresh Lemon Soda and melt-in-mouth Garam Gulab Jamun and Kulfi',
+      'highlight the thick creamy shakes, refreshing Fresh Lemon Soda and comforting Hot Coffee/Tea',
     ],
     seoKeywords: [
       'cold coffee shakes and gulab jamun in Gurdaspur',
@@ -462,15 +555,35 @@ const CHIPS = {
       'budget friendly family restaurant in Gurdaspur',
     ],
   },
-  'Family & Outdoor': {
-    id: 'chip_family_outdoor',
-    text: 'warm family hall, pleasant outdoor seating, all-you-can-eat comfort, attentive service and budget-friendly ₹200–400 dining',
-    must: /family|family hall|outdoor|seating|service|budget|affordable|dhaba/i,
+  'Ice Cream & Gulab Jamun': {
+    id: 'chip_desserts',
+    text: 'Ice Cream & Sweets: Vanilla, Strawberry, Butter Scotch, Chocolate, Kulfi, Kaju Kishmish, Mix Fruit Ice Cream and hot Garam Gulab Jamun (2 Pcs)',
+    must: /ice cream|kulfi|kaju kishmish|butter scotch|mix fruit|gulab jamun|sweet|dessert/i,
+    forbid: /mutton|fish curry|keema|rogan josh/i,
+    strictRule: 'Focus strictly on Ice Cream (Vanilla, Strawberry, Butter Scotch, Chocolate, Kulfi, Kaju Kishmish, Mix Fruit) and hot Garam Gulab Jamun. Do NOT mention Mutton, Fish Curry, or Keema.',
+    personas: [
+      'a family diner in Gurdaspur who finished dinner on a sweet note with hot Garam Gulab Jamun, Kulfi and Kaju Kishmish Ice Cream',
+    ],
+    buyerLines: [
+      'You finished your meal with hot Garam Gulab Jamun (2 Pcs) and Kulfi here.',
+      'You ordered Kaju Kishmish and Butter Scotch Ice Cream for dessert.',
+    ],
+    openers: [
+      'start with finishing your meal with hot Garam Gulab Jamun or Kulfi at RAI HUT Dhaba',
+    ],
+    middleFlows: [
+      'highlight the melt-in-mouth warmth of Garam Gulab Jamun and creamy Kulfi / Kaju Kishmish / Butter Scotch Ice Cream',
+    ],
+    seoKeywords: [
+      'cold coffee shakes and gulab jamun in Gurdaspur',
+      'RAI HUT Dhaba Gurdaspur Punjab',
+      'budget friendly family restaurant in Gurdaspur',
+    ],
   },
-  'Tanda Rd Gurdaspur': {
-    id: 'chip_location',
-    text: 'convenient location on Gurdaspur–Shri Hargobindpur–Tanda Rd in Kootan, Kunt, Punjab 143527',
-    must: /gurdaspur|hargobindpur|tanda|kootan|kunt|punjab|143527|location/i,
+  'Family Hall & Outdoor': {
+    id: 'chip_family_outdoor',
+    text: 'warm family hall, pleasant outdoor seating, all-you-can-eat comfort, attentive service and budget-friendly ₹200–400 dining on Gurdaspur–Shri Hargobindpur–Tanda Rd, Kootan, Kunt',
+    must: /family|family hall|outdoor|seating|service|budget|affordable|gurdaspur|tanda|kootan|dhaba/i,
   },
 };
 
@@ -487,7 +600,7 @@ const PERSONAS = [
   { id: 'punjabi_family', cls: 'upper', text: 'a Punjabi family from Gurdaspur dining in the family hall at RAI HUT Dhaba, warm and appreciative of both veg and non-veg variety' },
   { id: 'highway_traveller', cls: 'middle', text: 'a traveller on Gurdaspur–Shri Hargobindpur–Tanda Road stopping for hot dhaba food and outdoor seating, crisp and satisfied tone' },
   { id: 'local_kootan', cls: 'mass', text: 'a local resident near Kootan / Kunt Gurdaspur, speaks plain and natural, short sentences, a little loose grammar is fine' },
-  { id: 'friends_group', cls: 'middle', text: 'a group of friends sharing Tandoori Chicken, Soya Chaap, Rai Hut Special Pizza, Noodles and Cold Coffee, upbeat and casual tone' },
+  { id: 'friends_group', cls: 'middle', text: 'a group of friends sharing Tandoori Chicken, Fish Fry, Soya Chaap, Rai Hut Special Pizza, Noodles and Cold Coffee, upbeat and casual tone' },
   { id: 'blunt', cls: 'mass', text: 'a straightforward no-nonsense foodie, few words, says only what tasted great and felt worth the money' },
 ];
 
@@ -499,13 +612,13 @@ const WRITING_STYLES = [
 ];
 
 const HINGLISH_LEVELS = [
-  'mostly Hindi/Punjabi-friendly Roman words with English dish names like Butter Chicken, Soya Chaap, Paneer Tikka, Pizza, Biryani, Naan, Shake',
+  'mostly Hindi/Punjabi-friendly Roman words with English dish names like Butter Chicken, Soya Chaap, Paneer Tikka, Fish Fry, Pizza, Biryani, Naan, Shake',
   'half Hindi, half English words',
   'Hindi grammar with common food words in English',
 ];
 
 const OPENERS = [
-  'start with what you ordered at RAI HUT Dhaba (Butter Chicken, Tandoori Chicken, Soya Chaap, Paneer Tikka, Mutton Rogan Josh, Pizza, Noodles or Biryani)',
+  'start with what you ordered at RAI HUT Dhaba (Butter Chicken, Tandoori Chicken, Fish Fry, Soya Chaap, Paneer Tikka, Mutton Rogan Josh, Pizza, Noodles or Biryani)',
   'start with stopping on Gurdaspur–Shri Hargobindpur–Tanda Road near Kootan',
   'start with the welcoming family hall and pleasant outdoor seating',
   'start with how big and varied the veg and non-veg menu is',
@@ -514,10 +627,10 @@ const OPENERS = [
 ];
 
 const MIDDLE_FLOWS = [
-  'mention the smoky Tandoori Chicken, Fish Tikka/Fry, Malai Soya Chaap or rich Desi Ghee Butter/Karahi Chicken and Mutton Rogan Josh',
+  'mention the smoky Tandoori Chicken, Fish Tikka/Fry/Fingers, Malai Soya Chaap or rich Desi Ghee Butter/Karahi Chicken and Mutton Rogan Josh',
   'highlight the pure-veg options like Paneer Tikka Tiranga, Mushroom Stuffed Tikka, Dal Makhani, Paneer Lababdar and Malai Kofta',
-  'describe the variety of Chinese starters (Spring Rolls, Chilly Chicken, Mushroom Duplex), Hakka Noodles, Manchow Soup, Pizzas and Jambo Grilled Sandwiches',
-  'talk about the Chicken/Mutton Biryani with Gravy, Keema/Cheese Naan with Gravy, Onion Garlic Kulcha, Shakes and hot Garam Gulab Jamun',
+  'describe the variety of Chinese starters (Spring Rolls, Chilly Chicken, Cheese Finger, Mushroom Duplex), Hakka Noodles, Manchow Soup, Pizzas and Jambo Grilled Sandwiches',
+  'talk about the Chicken/Mutton Biryani with Gravy, Keema/Cheese Naan with Gravy, Onion Garlic Kulcha, Shakes, Kulfi and hot Garam Gulab Jamun',
 ];
 
 const ENDINGS = [
@@ -537,13 +650,13 @@ const BUYER_LINES = [
 const EXAMPLES = {
   ENGLISH: [
     'Loved the Butter Chicken, Garlic Naan and outdoor seating at RAI HUT Dhaba in Gurdaspur.',
-    'Stopped on Tanda Road near Kootan for Tandoori Chicken, Paneer Tikka and Mutton Biryani, hot food and fair prices.',
+    'Stopped on Tanda Road near Kootan for Tandoori Chicken, Fish Fry, Paneer Tikka and Mutton Biryani, hot food and fair prices.',
     'Visited RAI HUT Dhaba on Gurdaspur–Shri Hargobindpur–Tanda Road with family and was impressed by the huge veg and non-veg menu. We ordered Malai Soya Chaap, Desi Ghee Karahi Chicken, Cheese Naan with Gravy, Chicken Noodles and Garam Gulab Jamun. Everything came out piping hot, the family hall felt comfortable and the ₹200–400 range is very pocket-friendly.',
   ],
   HINGLISH: [
     'gurdaspur tanda road par RAI HUT Dhaba ka butter chicken aur naan kaafi tasty laga.',
     'kootan ke paas family ke saath paneer tikka, fish fry, biryani aur cold coffee li thi, service aur seating dono achhe mile.',
-    'gurdaspur me Shri Hargobindpur Tanda Road par RAI HUT Dhaba gaye the family dinner ke liye. Menu me soya chaap, tandoori chicken, dal makhani, noodles, pizza aur keema naan with gravy sab options the. Khana garam aur fresh serve hua aur garam gulab jamun ne meal perfect bana diya.',
+    'gurdaspur me Shri Hargobindpur Tanda Road par RAI HUT Dhaba gaye the family dinner ke liye. Menu me soya chaap, tandoori chicken, fish fingers, dal makhani, noodles, pizza aur keema naan with gravy sab options the. Khana garam aur fresh serve hua aur garam gulab jamun ne meal perfect bana diya.',
   ],
 };
 
@@ -861,7 +974,7 @@ function buildPrompt(body, recent) {
   const category = String(body.category || 'PUNJABI DHABA, FAMILY HALL & MULTI-CUISINE IN GURDASPUR').slice(0, 200);
   const description = String(
     body.description ||
-      '4.5-star rated Punjabi dhaba and family restaurant on Gurdaspur - Shri Hargobindpur - Tanda Rd, Kootan, Kunt, Punjab 143527 (₹200–400, open till 11 PM), with family hall and outdoor seating, serving Soya Chaap, Tandoori Chicken & Fish, Butter/Karahi/Desi Ghee Chicken, Mutton Rogan Josh, Paneer & Mushroom Tikka, Dal Makhani, Chinese Veg/Non-Veg, Noodles, Soups, Veg/Non-Veg Pizzas, Grilled Sandwiches, Pasta, Fries, Biryani, Naan/Kulcha, Shakes, Ice Cream & Garam Gulab Jamun.'
+      '4.5-star rated Punjabi dhaba and family restaurant on Gurdaspur - Shri Hargobindpur - Tanda Rd, Kootan, Kunt, Punjab 143527 (₹200–400, open till 11 PM), with family hall and outdoor seating, serving Soya Chaap, Tandoori Chicken & Fish (Pakora/Tikka/Fry/Fingers/Chips), Butter/Karahi/Rara/Desi Ghee/Patiala Chicken, Mutton Rogan Josh/Keema Mutton, Paneer & Mushroom Tikka, Dal Makhani, Shahi/Lababdar/Dilruba Paneer, Malai Kofta, Chinese Veg/Non-Veg (Spring Rolls, Cheese Finger, Mushroom Duplex, Chilly Chicken, Lolly Pop), Veg/Chicken Noodles & Soups, Veg/Non-Veg Pizzas, Grilled Sandwiches, Pasta, Fries, Biryani with Gravy, Cheese/Keema Naan with Gravy, Kulcha, Makki Ki Roti, Shakes, Ice Cream/Kulfi & Garam Gulab Jamun.'
   ).slice(0, 600);
   const city = String(body.city || 'Gurdaspur, Punjab').slice(0, 120);
 
